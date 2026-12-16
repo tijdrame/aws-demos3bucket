@@ -14,9 +14,9 @@ import java.util.List;
 public class PipelineStack extends Stack {
     public PipelineStack(final Construct scope, final String id, final StackProps props) {
         super(scope, id, props);
-
+//---
         CodePipeline pipeline = CodePipeline.Builder.create(this, "Pipeline")
-                .pipelineName("MonPipelineJava")
+                .pipelineName("MonPipelineJava2")
                 .synthCodeBuildDefaults(CodeBuildOptions.builder()
                         .buildEnvironment(BuildEnvironment.builder()
                                 .buildImage(LinuxBuildImage.STANDARD_7_0)

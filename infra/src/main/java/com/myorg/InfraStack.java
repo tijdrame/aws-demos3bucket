@@ -20,12 +20,12 @@ public class InfraStack extends Stack {
 
         // The code that defines your stack goes here
         BucketProps bucketProps = BucketProps.builder()
-                .bucketName("demos3bucket-508266022496-2026")
+                .bucketName("demos3bucket-508266022495-2026")
                 .versioned(false)
                 .publicReadAccess(false)
                 .removalPolicy(RemovalPolicy.DESTROY)
                 .build();
-        Bucket bucket = new Bucket(this, "MyFirstBucketFromCdk", bucketProps);
+        Bucket bucket = new Bucket(this, "MyFirstBucketFromCdk2", bucketProps);
         // example resource
         // final Queue queue = Queue.Builder.create(this, "InfraQueue")
         //         .visibilityTimeout(Duration.seconds(300))
