@@ -16,7 +16,7 @@ public class PipelineStack extends Stack {
         super(scope, id, props);
 //---
         CodePipeline pipeline = CodePipeline.Builder.create(this, "Pipeline")
-                .pipelineName("MonPipelineJava2")
+                .pipelineName("MonPipelineJava")
                 .synthCodeBuildDefaults(CodeBuildOptions.builder()
                         .buildEnvironment(BuildEnvironment.builder()
                                 .buildImage(LinuxBuildImage.STANDARD_7_0)
