@@ -45,7 +45,14 @@ public class PipelineStack extends Stack {
                 .build();
 
         // 2. Ajouter le Stage Prod avec l'étape d'approbation en pré-requis (.pre)
-        pipeline.addStage(
+        /*pipeline.addStage(new PipelineAppStage(this, "Test", StageProps.builder()
+                .env(Environment.builder()
+                        .account("508266022496")
+                        .region("us-east-1")
+                        .build())
+                .build());*/
+        pipeline
+                .addStage(
                 new PipelineAppStage(this, "Prod", StageProps.builder()
                         .env(Environment.builder()
                                 .account("508266022496")
